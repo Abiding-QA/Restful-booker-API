@@ -1,0 +1,30 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Complete API test suite for Restful Booker — https://restful-booker.herokuapp.com",
+  "scripts": {
+    "test": "jest --runInBand --forceExit",
+    "test:auth": "jest tests/auth.test.js --runInBand --forceExit",
+    "test:booking": "jest tests/booking.test.js --runInBand --forceExit",
+    "test:crud": "jest tests/booking-crud.test.js --runInBand --forceExit",
+    "test:health": "jest tests/health.test.js --runInBand --forceExit",
+    "test:verbose": "jest --runInBand --forceExit --verbose",
+    "test:ci": "jest --runInBand --forceExit --ci --reporters=default --reporters=jest-junit"
+  },
+  "keywords": ["api", "testing", "restful-booker", "jest"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 30000,
+    "setupFilesAfterFramework": [],
+    "reporters": ["default"]
+  }
+}
